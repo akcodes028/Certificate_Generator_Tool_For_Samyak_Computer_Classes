@@ -59,3 +59,4 @@ studentName, courseName, grade, joiningDate, endingDate
 
 The course completion certificate uses the title `Certificate of Excellence` and includes the highlighted wording for live project based internship with training.
 "# Certificate_Generator_Tool_For_Samyak_Computer_Classes" 
+"# Certificate_Generator_Tool_For_Samyak_Computer_Classes" 
