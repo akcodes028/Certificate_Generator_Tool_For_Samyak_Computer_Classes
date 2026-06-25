@@ -1,0 +1,21 @@
+<section class="panel">
+  <div class="panel-head responsive-head">
+    <div>
+      <p class="eyebrow">Generated records</p>
+      <h2>History</h2>
+    </div>
+    <div class="search-tools">
+      <label class="search-box"><i data-lucide="search"></i><input id="historySearch" placeholder="Search ID, student, course"></label>
+      <select id="historyFilter" aria-label="Filter history">
+        <option value="all">All Types</option>
+        <option value="exam">Examination</option>
+        <option value="course">Course Completion</option>
+      </select>
+    </div>
+  </div>
+  <div class="suggestion-panel compact-suggestions">
+    <strong>Search suggestions</strong>
+    <div class="chip-row"><span>All</span><span>Student name</span><span>Certificate ID</span><span>Course name</span><span>Exam</span><span>Completion</span></div>
+  </div>
+  <div class="categorized-stack" id="historyList"></div>
+</section>

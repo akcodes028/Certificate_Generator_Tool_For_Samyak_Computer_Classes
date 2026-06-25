@@ -1,0 +1,61 @@
+<div class="content-grid editor-grid">
+  <section class="panel">
+    <div class="panel-head">
+      <div>
+        <p class="eyebrow">Single generator</p>
+        <h2>Certificate Details</h2>
+      </div>
+    </div>
+    <form class="form-grid" id="singleForm">
+      <label>Template
+        <select name="template">
+          <option value="exam">Examination Certificate</option>
+          <option value="course">Course Completion Certificate</option>
+        </select>
+      </label>
+      <label>Student Name
+        <input name="studentName" value="Abhi Kayasth" required>
+      </label>
+      <label>Course Name
+        <input name="courseName" value="MS Office">
+      </label>
+      <div class="row-pair">
+        <label>Issue Date
+          <input name="issueDate" type="date" required>
+        </label>
+        <label>Grade / Excellence
+          <input name="grade" value="A">
+        </label>
+      </div>
+      <div class="row-pair course-only">
+        <label>Joining Date
+          <input name="joiningDate" type="date">
+        </label>
+        <label>Ending Date
+          <input name="endingDate" type="date">
+        </label>
+      </div>
+      <label>Certificate ID
+        <input name="certificateId" readonly>
+      </label>
+      <div class="toggle-row option-strip">
+        <label><input type="checkbox" name="includeSignature" checked> Include Signature</label>
+        <label><input type="checkbox" name="includeStamp" checked> Include Stamp</label>
+      </div>
+      <div class="button-row">
+        <button class="button primary" type="button" data-generate="pdf"><i data-lucide="file-text"></i><span>Generate PDF</span></button>
+        <button class="button secondary" type="button" data-generate="png"><i data-lucide="image"></i><span>PNG</span></button>
+        <button class="button secondary" type="button" data-generate="jpg"><i data-lucide="image-down"></i><span>JPG</span></button>
+      </div>
+    </form>
+  </section>
+  <section class="preview-panel compact-preview">
+    <div class="preview-toolbar">
+      <strong>Live Preview</strong>
+      <span id="singlePreviewMeta">Fit to screen</span>
+    </div>
+    <div class="certificate-stage">
+      <div id="singleCertificate"></div>
+    </div>
+  </section>
+</div>

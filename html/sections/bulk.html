@@ -1,0 +1,81 @@
+<div class="section-stack">
+  <div class="content-grid two-columns">
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Bulk generator</p>
+          <h2>Upload Student Data</h2>
+        </div>
+      </div>
+      <form class="form-grid" id="bulkForm">
+        <label>Template
+          <select name="template">
+            <option value="exam">Examination Certificate</option>
+            <option value="course">Course Completion Certificate</option>
+          </select>
+        </label>
+        <label>Excel or CSV File
+          <input type="file" name="file" accept=".xlsx,.csv">
+        </label>
+        <div class="suggestion-panel">
+          <strong>Suggested upload columns</strong>
+          <div class="chip-row">
+            <span>studentName</span><span>courseName</span><span>grade</span><span>totalMarks</span><span>percentage</span><span>result</span><span>joiningDate</span><span>endingDate</span>
+          </div>
+          <p>For course completion, use studentName, courseName, grade, joiningDate, and endingDate. Exam files can also include totalMarks, percentage, and result.</p>
+        </div>
+        <div class="row-pair">
+          <label>From Row
+            <input type="number" name="fromRow" min="1" value="1">
+          </label>
+          <label>To Row
+            <input type="number" name="toRow" min="1" value="100">
+          </label>
+        </div>
+        <div class="summary-box" id="bulkSummary">
+          <span>Total Records Found: 0</span>
+          <span>Records Selected: 0</span>
+          <span>Template Selected: Examination Certificate</span>
+          <span>Certificate Type: Exam</span>
+        </div>
+        <div class="button-row">
+          <button class="button primary" type="button" id="generateBulk"><i data-lucide="play"></i><span>Generate Selected</span></button>
+          <button class="button secondary" type="button" id="downloadZip"><i data-lucide="archive"></i><span>Download ZIP</span></button>
+        </div>
+      </form>
+    </section>
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Smart preview</p>
+          <h2>Student Selection</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th></th><th>Row</th><th>Name</th><th>Course</th><th>Grade</th></tr></thead>
+          <tbody id="bulkRows"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  <section class="preview-panel compact-preview bulk-preview-panel">
+    <div class="preview-toolbar">
+      <strong>Selected Template Preview</strong>
+      <span id="bulkPreviewMeta">First selected student</span>
+    </div>
+    <div class="certificate-stage">
+      <div id="bulkCertificatePreview"></div>
+    </div>
+  </section>
+  <section class="panel">
+    <div class="panel-head">
+      <div>
+        <p class="eyebrow">Generation engine</p>
+        <h2>Status</h2>
+      </div>
+      <strong id="bulkStatus">Ready</strong>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="bulkProgress"></div></div>
+  </section>
+</div>

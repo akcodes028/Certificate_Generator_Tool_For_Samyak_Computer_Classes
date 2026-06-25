@@ -1,0 +1,2 @@
+certificateId,studentName,courseName,issueDate,grade,totalMarks,percentage,result,template,joiningDate,endingDate,verificationUrl,createdAt
+SAMYAK-2026-0001,Abhi Kayasth,MS Office,2026-06-12,A,86/100,86.00%,PASS,exam,,,https://domain.com/verify/SAMYAK-2026-0001,2026-06-12T10:00:00.000Z

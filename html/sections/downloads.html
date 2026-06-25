@@ -1,0 +1,21 @@
+<section class="panel">
+  <div class="panel-head responsive-head">
+    <div>
+      <p class="eyebrow">Download center</p>
+      <h2>Generated Certificates</h2>
+    </div>
+    <div class="search-tools">
+      <label class="search-box"><i data-lucide="search"></i><input id="downloadSearch" placeholder="Search by name, ID, course"></label>
+      <select id="downloadFilter" aria-label="Filter downloads">
+        <option value="all">All Types</option>
+        <option value="exam">Examination</option>
+        <option value="course">Course Completion</option>
+      </select>
+    </div>
+  </div>
+  <div class="suggestion-panel compact-suggestions">
+    <strong>Suggestions</strong>
+    <div class="chip-row"><span>All</span><span>Examination</span><span>Course Completion</span><span>Search student name</span><span>Search certificate ID</span></div>
+  </div>
+  <div class="categorized-stack" id="downloadGrid"></div>
+</section>

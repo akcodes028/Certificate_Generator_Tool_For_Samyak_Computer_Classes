@@ -1,0 +1,47 @@
+<div class="section-stack">
+  <section class="dashboard-hero">
+    <div>
+      <p class="eyebrow">Samyak production control</p>
+      <h2>Generate, verify, and track certificates from one calm workspace.</h2>
+      <p>Focused analytics for examination certificates and course completion certificates.</p>
+    </div>
+    <div class="hero-flow">
+      <span>Dashboard</span><i data-lucide="chevron-right"></i><span>Generate</span><i data-lucide="chevron-right"></i><span>Preview</span><i data-lucide="chevron-right"></i><span>Download</span>
+    </div>
+  </section>
+
+  <section class="panel dashboard-search-panel">
+    <div class="search-tools">
+      <label class="search-box"><i data-lucide="search"></i><input id="dashboardSearch" placeholder="Search student, course, certificate ID"></label>
+      <select id="dashboardFilter" aria-label="Filter dashboard records">
+        <option value="all">All Types</option>
+        <option value="exam">Examination</option>
+        <option value="course">Course Completion</option>
+      </select>
+    </div>
+  </section>
+
+  <div class="stats-grid" id="statsGrid"></div>
+
+  <div class="content-grid dashboard-grid">
+    <section class="panel glass-panel">
+      <div class="panel-head"><div><p class="eyebrow">Analytics</p><h2>Certificate Mix</h2></div></div>
+      <div class="chart-card" id="typeChart"></div>
+    </section>
+    <section class="panel glass-panel">
+      <div class="panel-head"><div><p class="eyebrow">Trend</p><h2>7 Day Generation</h2></div></div>
+      <div class="bar-chart" id="weeklyChart"></div>
+    </section>
+  </div>
+
+  <div class="content-grid two-columns">
+    <section class="panel glass-panel">
+      <div class="panel-head"><div><p class="eyebrow">Recent</p><h2>Recent Activity</h2></div></div>
+      <div class="activity-list" id="activityList"></div>
+    </section>
+    <section class="panel glass-panel">
+      <div class="panel-head"><div><p class="eyebrow">Filtered</p><h2>Search Results</h2></div></div>
+      <div class="activity-list" id="dashboardResults"></div>
+    </section>
+  </div>
+</div>
